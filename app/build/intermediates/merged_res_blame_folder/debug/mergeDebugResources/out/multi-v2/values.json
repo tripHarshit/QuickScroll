@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.shorts.app-mergeDebugResources-49:/values/values.xml",
+            "outputFile": "com.example.shorts.app-mergeDebugResources-50:/values/values.xml",
             "map": [
                 {
                     "source": "C:\\Users\\HARSHIT TRIPATHI\\.gradle\\caches\\8.9\\transforms\\9dc0d3c9c4113c89066659e2d1f62506\\transformed\\recyclerview-1.3.0\\res\\values\\values.xml",

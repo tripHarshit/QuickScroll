@@ -54,6 +54,12 @@ dependencies {
     
     // Extended Icons
     implementation("androidx.compose.material:material-icons-extended")
+    // ViewModel
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0")
+    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.7.0")
+
+    // Coroutines
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
     
     // ExoPlayer (Media3) for video playback
     implementation("androidx.media3:media3-exoplayer:1.2.1")
